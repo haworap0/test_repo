@@ -88,7 +88,7 @@ To manaually set working directory while building up my Rmarkdown file, just go 
 
 ```{r,read data}
 library(readr)
-energy <- read_csv("../../data/IRENA data.csv", skip=1)
+energy <- read_csv("../data/IRENA data.csv", skip=1)
 ```
 
 ```{r explore data,}
@@ -118,7 +118,7 @@ energy %>% pull(`Country/area`) %>% unique
 ```{r}
   #filter data
 fenergy <-
-  eergy %>% 
+  energy %>% 
   filter(`Country/area`=='United States of America (the)')
 ```
 
