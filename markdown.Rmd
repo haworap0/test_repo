@@ -113,15 +113,16 @@ energy %>% head
 energy %>% tail
 energy %>% pull(Technology) %>% unique %>% sort
 energy %>% pull(`Country/area`) %>% unique
-````
+```
 
 ```{r}
   #filter data
 fenergy <-
   eergy %>% 
   filter(`Country/area`=='United States of America (the)')
-`````
+```
 
+#Bringing in new datasets
 
 
 
